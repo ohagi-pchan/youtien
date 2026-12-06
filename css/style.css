@@ -1713,3 +1713,235 @@ h1::after {
         width: min(100%, 520px);
     }
 }
+
+
+/* スマホ表示の微調整（700px以下） */
+@media screen and (max-width: 700px) {
+    body {
+        font-size: 15px;
+    }
+
+    p {
+        font-size: .92rem;
+        line-height: 1.85;
+    }
+
+    .main > section,
+    .main > .content-section {
+        width: calc(100% - 28px);
+    }
+
+    .hero-section {
+        padding: 84px 14px 34px;
+    }
+
+    .fukidashi-02-04 {
+        width: calc(100% - 8px);
+        margin-bottom: 28px;
+        font-size: clamp(1.65rem, 7.4vw, 2.15rem);
+        line-height: 1.55;
+    }
+
+    .fukidashi-02-04 > .text {
+        padding: 16px 14px;
+        border-radius: 19px;
+    }
+
+    .slider .slick-slide {
+        margin: 0 6px;
+    }
+
+    .slider img,
+    .top-img {
+        height: 174px;
+        border-radius: 18px;
+    }
+
+    section {
+        margin: 58px auto 70px;
+    }
+
+    h1 {
+        font-size: clamp(1.65rem, 7.5vw, 2rem);
+        letter-spacing: .04em;
+        line-height: 1.45;
+    }
+
+    .section-lead {
+        margin-bottom: 20px;
+        font-size: .78rem;
+        line-height: 1.7;
+        letter-spacing: .02em;
+    }
+
+    .news-section {
+        padding-top: 30px;
+    }
+
+    .info-box {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 3px 8px;
+        min-height: 0;
+        margin: 10px 0;
+        padding: 13px 14px;
+        border-radius: 15px;
+    }
+
+    .info-p1 {
+        grid-column: 1 / -1;
+        font-size: .76rem !important;
+        line-height: 1.4;
+    }
+
+    .info-p2 {
+        min-width: 0;
+        font-size: .88rem !important;
+        line-height: 1.65;
+    }
+
+    .want {
+        margin: 50px 0 68px;
+        padding: 40px 16px;
+    }
+
+    .want-flex {
+        gap: 22px;
+    }
+
+    .want-p1 {
+        font-size: clamp(1.55rem, 7vw, 1.95rem);
+        line-height: 1.65;
+    }
+
+    .want-right p {
+        margin-bottom: 20px;
+        font-size: .9rem;
+        line-height: 1.85;
+    }
+
+    .button-33 {
+        min-width: 0;
+        padding: 11px 14px;
+        font-size: .88rem;
+    }
+
+    .attraction-section {
+        margin-top: 64px;
+    }
+
+    .atr-flex {
+        margin: 28px 0 24px;
+        padding: 12px;
+        gap: 18px;
+        border-radius: 20px;
+    }
+
+    .atr-img1 {
+        border-radius: 15px;
+    }
+
+    .atr-p1 {
+        margin-bottom: 8px;
+        font-size: 1.13rem;
+        line-height: 1.65;
+    }
+
+    .atr-p2,
+    .atr-p3 {
+        font-size: .88rem;
+        line-height: 1.8;
+    }
+
+    .atr-under {
+        gap: 13px;
+    }
+
+    .atr-item {
+        padding: 11px 11px 17px;
+        border-radius: 18px;
+    }
+
+    .atr-img2 {
+        height: 155px;
+        border-radius: 14px;
+    }
+
+    h2 {
+        margin: 14px 0 7px;
+        font-size: 1.25rem;
+    }
+
+    .faq-section {
+        margin-top: 62px;
+        padding-bottom: 8px;
+    }
+
+    .container {
+        margin-top: 22px;
+    }
+
+    .accordion__wrappre {
+        margin-bottom: 11px;
+        border-radius: 14px;
+    }
+
+    .accordion__title {
+        padding: 16px 47px 16px 15px;
+        font-size: .88rem;
+        line-height: 1.55;
+    }
+
+    .accordion__icon {
+        right: 16px;
+        width: 21px;
+        height: 21px;
+    }
+
+    .accordion__text {
+        padding-left: 15px;
+        padding-right: 47px;
+        font-size: .82rem;
+        line-height: 1.75;
+    }
+
+    footer {
+        margin-top: 18px;
+    }
+
+    .p-footer {
+        padding: 34px 18px 24px;
+    }
+
+    .p-footer__copyLight {
+        margin-top: 34px;
+        font-size: .75rem;
+    }
+}
+
+@media screen and (max-width: 380px) {
+    .header-logo-text {
+        font-size: 1.55rem;
+    }
+
+    .hero-section {
+        padding-top: 80px;
+    }
+
+    .fukidashi-02-04 {
+        font-size: 1.55rem;
+    }
+
+    .slider img,
+    .top-img {
+        height: 155px;
+    }
+
+    .info-p2 {
+        font-size: .82rem !important;
+    }
+
+    .want-p1 {
+        font-size: 1.5rem;
+    }
+}
