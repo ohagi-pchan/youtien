@@ -166,6 +166,17 @@ h1{
     width: 120px;
     height: auto;
 }
+.header-logo-text {
+    display: block;
+    width: 120px;
+    color: var(--white);
+    font-family: "Zen Kurenaido", sans-serif;
+    font-size: 30px;
+    line-height: 1;
+    letter-spacing: .08em;
+    text-align: center;
+    text-decoration: none;
+}
 .header ul{
     flex-direction: column;
 }
@@ -778,6 +789,15 @@ footer{
     max-width: 180px;
     margin-right: auto;
     margin-left: auto;
+}
+.p-footer__logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--main);
+    font-family: "Zen Kurenaido", sans-serif;
+    font-size: 34px;
+    letter-spacing: .08em;
 }
 .p-footer__copyLight {
     text-align: center;
