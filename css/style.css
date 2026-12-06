@@ -1978,3 +1978,29 @@ h1::after,
         line-height: 1;
     }
 }
+
+/* 左メニューとフッターのリストマーカーを表示しない */
+.header ul,
+.header li,
+#g-nav ul,
+#g-nav li,
+.p-footer__navList,
+.p-footer__navItem {
+    list-style: none !important;
+}
+
+.header ul,
+#g-nav ul,
+.p-footer__navList {
+    padding-left: 0;
+}
+
+.header li::before,
+.header li::after,
+#g-nav li::before,
+#g-nav li::after,
+.p-footer__navItem::before,
+.p-footer__navItem::after {
+    display: none !important;
+    content: none !important;
+}
